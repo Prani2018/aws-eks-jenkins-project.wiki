@@ -38,4 +38,5 @@ Confirm that the DNS for the host points to the Ingress Controller’s external 
 
 
 Reference:
+https://bhavyabojanapalli.hashnode.dev/kubernetes-interview-questions-on-ingress-day-5
 https://overcast.blog/kubernetes-ingress-controllers-and-ingress-resources-a-practical-guide-7a709dec3e4b
