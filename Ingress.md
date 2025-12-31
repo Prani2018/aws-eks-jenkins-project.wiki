@@ -12,7 +12,7 @@ An Ingress Controller is the actual software (e.g., NGINX, Traefik, HAProxy) tha
 
 You use the IngressClass resource. Each Ingress Controller is associated with a specific class name, and Ingress resources specify which controller should manage them using the ingressClassName field.
 
-How does Ingress differ from a standard Kubernetes Service?
+**How does Ingress differ from a standard Kubernetes Service?**
 
 Services (like ClusterIP or NodePort) operate primarily at Layer 4 (TCP/UDP), whereas Ingress operates at Layer 7 (HTTP/HTTPS). Ingress allows multiple services to be exposed through a single entry point (IP address), whereas a LoadBalancer service typically requires a separate external IP for every service.
 
